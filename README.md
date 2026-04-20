@@ -38,13 +38,8 @@ Plaintext
 ├── results/            # Saved plots (ACF/PACF, GARCH Forecasts)
 └── README.md           # Project documentation
 
-3. Technical Summary (Model Comparison)
-Include a table to show the progression of your model selection:
-
-Model	Purpose	Key Metric	Finding
-ARIMA(0,1,0)	Price Direction	Prob(Q) = 0.07	Residuals behave like a Random Walk.
-ARCH(1)	Volatility	AIC = 8685.68	Captured basic "fat tail" behavior.
-GARCH(1,1)	Volatility Persistence	AIC = 8503.11	Winner: Captured long-term risk clusters.
+Compared models: ARIMA(0,1,0), ARCH(1) & GARCH(1,1)	
+GARCH(1,1) --> AIC = 8503.11	Winner: Captured long-term risk clusters.
 
 Install Requirements: pip install yfinance arch statsmodels pandas matplotlib
 
